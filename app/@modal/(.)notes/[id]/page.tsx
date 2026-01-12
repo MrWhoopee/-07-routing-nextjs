@@ -4,7 +4,7 @@ import {
   dehydrate,
 } from "@tanstack/react-query";
 import { fetchNoteById } from "@/lib/api";
-import NotesPreviewClient from "./NotesPreview.client";
+import NotesPreviewClient from "./NotePreview.client";
 
 interface NotesPreviewPageProps {
   params: Promise<{ id: string }>;
