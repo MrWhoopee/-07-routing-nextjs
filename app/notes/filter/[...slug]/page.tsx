@@ -18,7 +18,7 @@ export default async function App({ params }: Props) {
   const queryClient = new QueryClient();
 
   await queryClient.prefetchQuery({
-    queryKey: ["notes", 1, PER_PAGE],
+    queryKey: ["notes", 1, PER_PAGE, tag],
     queryFn: () => fetchNotes({ page: 1, perPage: PER_PAGE, tag }),
   });
 
